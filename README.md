@@ -1,124 +1,27 @@
-# APTYOU SERVICES PRIVATE LIMITED - Corporate Website
+# AptYou Services Private Limited
 
-A professional, clean, and responsive corporate website for APTYOU SERVICES PRIVATE LIMITED.
+[The AptYou corporate website](https://www.aptyou.one/) presents our work in basic literacy. [AptyRead](https://www.aptyread.ai/) focuses on English reading and [AptyMalayalam](https://aptymalayalam.com/) on Malayalam reading and writing.
 
-## Company Information
+## Local preview and publishing
 
-- **Company Name:** APTYOU SERVICES PRIVATE LIMITED
-- **Domain:** aptyou.one
-- **Registered Address:** 15/367, Kurumbathur, Thirunavaya, Malappuram, Kerala, India - 676301
-- **Git Repository:** https://github.com/AptYou-Official/aptyou-website.git
+Open [index.html](index.html) in a browser, or run `python -m http.server 8000 --bind 127.0.0.1` from the repository root and visit [the local preview](http://127.0.0.1:8000/).
 
-## Website Structure
+The website has no build step. Deploy the seven HTML files, `styles.css`, `site.js`, `assets/`, `robots.txt` and `sitemap.xml` to the web root. See [the deployment guide](DEPLOYMENT_GUIDE.md) for the existing hosting workflow. Keep the canonical and sitemap URLs consistent if the production domain changes.
 
-This is a static HTML website with the following pages:
+## Pages
 
-- **index.html** - Homepage with hero section, company overview, products preview, and CTAs
-- **about.html** - About Us page with mission, vision, values, and company background
-- **products.html** - Products page listing AptyRead and ANAR
-- **our-story.html** - Our Story page with company journey
-- **contact.html** - Contact page with full registered address, email, and contact form
-- **privacy.html** - Privacy Policy
-- **terms.html** - Terms & Conditions
+- [Home](index.html) features a manual slideshow and links to the product websites.
+- [Products](products.html) shows AptyRead screens and an interactive Malayalam word example. Use `#aptyread` and `#aptymalayalam` for direct links.
+- [About](about.html) explains the company and our approach to literacy. [Our story](our-story.html) covers our history.
+- [Contact](contact.html) links directly to support@aptyou.one. The homepage footer lists the registered office, CIN, office telephone and designated contact.
+- [Privacy](privacy.html) and [terms](terms.html) cover the corporate website.
 
-## Design
+When changing navigation or footer links, update all seven pages. Layout and responsive styles live in `styles.css`. The menu, manual slideshow and word activity are enhanced by `site.js`.
 
-### Brand Colors
-- **Primary (Coral):** #FF6B35
-- **Secondary (Cyan):** #0099CC
-- **Accent (Gold):** #FFB300
-- **Background:** #FFF9F7 (Warm - 5% coral + white)
+## Brand and images
 
-### Typography
-- **Font:** Inter (Google Fonts)
-- Clean, professional, readable typography
+The [brand files](assets/brand/) include SVGs with outlined lettering and transparent PNGs. Use `aptyou-services` with the full name, `aptyou` for a smaller wordmark, and `mark` for the symbol. The white versions are intended for dark backgrounds.
 
-### Features
-- Fully responsive design (mobile-friendly)
-- Clean, professional, trustworthy appearance
-- Simple header navigation and footer on all pages
-- Semantic HTML5 structure
-- Basic SEO meta tags
-- Fast-loading and optimized
+The local [Manrope](assets/fonts/OFL.txt) and [Noto Sans Malayalam](assets/fonts/OFL-Malayalam.txt) fonts use the SIL Open Font License. The blue Apty mascot and reading screens are from AptyRead. The tortoise and elephant artwork are from AptyMalayalam. [Photography notes and prompts](PHOTOGRAPHY.md) identify the generated illustrations of family learning.
 
-## Technical Details
-
-- **Technology:** Pure HTML/CSS/JavaScript (no frameworks)
-- **CSS:** External stylesheet (styles.css)
-- **JavaScript:** Minimal, only for basic form handling
-- **Structure:** Well-organized, semantic HTML5
-- **Accessibility:** Proper heading hierarchy, semantic HTML
-- **Performance:** Optimized, fast-loading
-
-## File Structure
-
-```
-aptyou-website/
-├── index.html          # Homepage
-├── about.html          # About Us page
-├── products.html       # Products page
-├── our-story.html      # Our Story page
-├── contact.html        # Contact page
-├── privacy.html        # Privacy Policy
-├── terms.html          # Terms & Conditions
-├── styles.css          # Main stylesheet
-├── README.md           # This file
-├── DEPLOYMENT_GUIDE.md # Deployment guide
-├── .gitignore          # Git ignore file
-├── robots.txt          # SEO robots file
-└── sitemap.xml         # SEO sitemap
-```
-
-## Deployment
-
-This website can be deployed to:
-- **Vercel** (Recommended - see DEPLOYMENT_GUIDE.md)
-- **GoDaddy** (Traditional hosting)
-- Any static hosting service
-
-### Quick Deploy to Vercel
-
-1. Push code to GitHub (already done)
-2. Go to https://vercel.com
-3. Import repository: `AptYou-Official/aptyou-website`
-4. Deploy (no build settings needed for static site)
-5. Add custom domain: `aptyou.one`
-
-See `DEPLOYMENT_GUIDE.md` for detailed instructions.
-
-## Contact Form
-
-The contact form on `contact.html` currently includes client-side validation. For production use, you'll need to:
-
-1. Connect it to a backend service (PHP, Node.js, etc.)
-2. Or use a third-party form service (Formspree, Netlify Forms, etc.)
-3. Or configure email sending through your hosting provider
-
-## Browser Support
-
-- Modern browsers (Chrome, Firefox, Safari, Edge)
-- Responsive design works on all device sizes
-- Graceful degradation for older browsers
-
-## Maintenance
-
-To update content:
-1. Edit the respective HTML files
-2. Update styles in `styles.css` if needed
-3. Test changes locally before deploying
-4. Upload updated files to hosting
-
-## License
-
-© 2024 APTYOU SERVICES PRIVATE LIMITED. All rights reserved.
-
-## Support
-
-For website-related inquiries, please contact:
-- **Email:** support@aptyou.one
-- **Phone:** +91-90741 42163
-- **Website:** https://aptyou.one
-
----
-
-**Last Updated:** 2025
+© 2026 AptYou Services Private Limited

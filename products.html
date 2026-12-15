@@ -1,178 +1,141 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-IN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Our Products - Learning tools that actually work. AptyRead for kids learning to read, ANAR for online tutoring. Each tool grew from watching real learners with real challenges.">
-    <meta name="keywords" content="AptYou, products, AptyRead, ANAR, online tutor, reading app, education, learning tools">
-    <meta name="author" content="APTYOU SERVICES PRIVATE LIMITED">
-    <title>Our Products - APTYOU SERVICES PRIVATE LIMITED</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AptyRead and AptyMalayalam | AptYou products</title>
+    <meta name="description" content="Explore English reading with AptyRead and Malayalam reading and writing with AptyMalayalam. Try activities designed for children and their families.">
+    <meta name="author" content="AptYou Services Private Limited">
+    <link rel="canonical" href="https://www.aptyou.one/products.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="AptYou">
+    <meta property="og:title" content="AptyRead and AptyMalayalam | AptYou products">
+    <meta property="og:description" content="Explore English reading with AptyRead and Malayalam reading and writing with AptyMalayalam. Try activities designed for children and their families.">
+    <meta property="og:url" content="https://www.aptyou.one/products.html">
+    <meta property="og:image" content="https://www.aptyou.one/assets/images/reading.webp">
+    <link rel="icon" href="assets/brand/mark.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="assets/brand/mark.png">
     <link rel="stylesheet" href="styles.css">
+    <script src="site.js" defer></script>
 </head>
 <body>
-    <!-- Header -->
-    <header>
-        <nav>
-            <div class="logo">AptYou</div>
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="products.html">Products</a></li>
-                <li><a href="our-story.html">Our Story</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a href="index.html" class="brand" aria-label="AptYou home"><img src="assets/brand/aptyou.svg" alt="AptYou" width="156" height="35"></a>
+            <button class="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="primary" hidden>
+                <span></span><span></span>
+            </button>
+            <nav class="primary" id="primary" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <div class="nav-products">
+                    <a href="products.html" aria-current="page">Products</a>
+                    <button class="products-toggle" aria-label="Product links" aria-expanded="false" aria-controls="product-links" hidden>
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                    <div class="dropdown" id="product-links" hidden>
+                        <a href="products.html#aptyread"><img src="assets/images/apty.webp" width="42" height="42" alt="">AptyRead</a>
+                        <a href="products.html#aptymalayalam"><img src="assets/images/tortoise.webp" width="42" height="42" alt="">AptyMalayalam</a>
+                    </div>
+                </div>
+                <a href="about.html">About us</a>
+                <a href="our-story.html">Our story</a>
+            </nav>
+            <a href="contact.html" class="btn header-contact">Get in touch <span class="arrow up" aria-hidden="true"></span></a>
+        </div>
     </header>
 
-    <!-- Page Hero -->
-    <section class="hero">
-        <div class="container">
-            <h1>Our Products</h1>
-            <p class="tagline">Learning tools that actually work.</p>
-            <p class="subtitle">We build platforms for different stages of learning. From a 5-year-old discovering their first words to a student preparing for exams. Each tool grew from watching real learners with real challenges.</p>
-        </div>
-    </section>
-
-    <!-- AptyRead -->
-    <section class="section">
-        <div class="container">
-            <div class="service-item" id="aptyread">
-                <h3 style="color: var(--coral);">AptyRead</h3>
-                <p style="font-size: 1.1rem; margin-bottom: 1rem;"><strong>Reading made simple for kids</strong></p>
-                <p style="color: var(--text-light); margin-bottom: 1.5rem;">Ages 3-10 | AI-enabled platform | Currently in English</p>
-                <p>Kids learn to read and write with their friend Apty. Four levels that grow with your child. No pressure, just progress.</p>
-                
-                <div style="margin-top: 2rem;">
-                    <h4 style="color: var(--text-dark); margin-bottom: 1rem;">What it covers:</h4>
-                    <ul style="margin-left: 2rem; color: var(--text-light); line-height: 1.8;">
-                        <li>Letter sounds and word building</li>
-                        <li>Reading fluency and comprehension</li>
-                        <li>Writing skills and vocabulary</li>
-                        <li>Stories that kids actually enjoy</li>
-                    </ul>
-                </div>
-
-                <p style="margin-top: 2rem;"><strong>Perfect for:</strong> Parents, schools, and anyone helping kids fall in love with reading.</p>
-                
-                <div style="margin-top: 2rem;">
-                    <a href="https://www.aptyread.ai/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Try AptyRead</a>
-                </div>
+    <main id="main">
+        <section class="page-title">
+            <div class="wrap">
+                <p class="eyebrow">Our products</p>
+                <h1>Learning to read and write</h1>
+                <p class="intro">Each language has its own sounds, letters and patterns. Our first two apps focus on English and Malayalam, with more languages planned.</p>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- ANAR -->
-    <section class="section" style="background-color: var(--white);">
-        <div class="container">
-            <div class="service-item" id="anar">
-                <h3 style="color: var(--cyan);">ANAR – Your Online Tutor</h3>
-                <p style="font-size: 1.1rem; margin-bottom: 1rem;"><strong>Real teachers, real help</strong></p>
-                <p style="color: var(--text-light); margin-bottom: 1.5rem;">For school students | All subjects</p>
-                <p>Live online classes with experienced teachers. One-on-one or small groups. We've helped thousands of students understand tough concepts and build confidence.</p>
-                
-                <div style="margin-top: 2rem;">
-                    <h4 style="color: var(--text-dark); margin-bottom: 1rem;">What we teach:</h4>
-                    <ul style="margin-left: 2rem; color: var(--text-light); line-height: 1.8;">
-                        <li>Math, Science, Languages</li>
-                        <li>Social Studies and more</li>
-                        <li>Homework help and exam prep</li>
-                        <li>Concept clarity, not just answers</li>
-                    </ul>
-                </div>
-
-                <p style="margin-top: 2rem;"><strong>Perfect for:</strong> Students who need personalized support and parents who want quality tutoring.</p>
-                
-                <div style="margin-top: 2rem;">
-                    <a href="contact.html" class="btn btn-secondary">Book a Session</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Which One Is Right for You -->
-    <section class="section">
-        <div class="container">
-            <div class="section-title">
-                <h2>Which One Is Right for You?</h2>
-            </div>
-            <div class="card-grid">
-                <div class="card">
-                    <h3>Your child is starting to read</h3>
-                    <p>Try AptyRead - A structured literacy learning platform that helps children become confident, independent readers.</p>
-                    <a href="https://www.aptyread.ai/" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="margin-top: 1rem; display: inline-block;">Try AptyRead</a>
-                </div>
-                <div class="card">
-                    <h3>Your student needs academic help</h3>
-                    <p>Book ANAR tutoring - Live online classes with real teachers for personalized support across all subjects.</p>
-                    <a href="contact.html" class="btn btn-outline" style="margin-top: 1rem; display: inline-block;">Book ANAR</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Questions -->
-    <section class="section" style="background-color: var(--white);">
-        <div class="container">
-            <div class="text-center">
-                <h2>Questions?</h2>
-                <p class="subtitle">Want to know more about any of our products? Ready to get started? Just curious about what we're building?</p>
-                <p style="font-size: 1.25rem; margin-top: 1rem;">
-                    <a href="mailto:support@aptyou.one" style="color: var(--coral); font-weight: 600;">support@aptyou.one</a>
-                </p>
-                <div class="cta-buttons mt-2">
-                    <a href="contact.html" class="btn btn-primary">Contact Us</a>
-                    <a href="index.html" class="btn btn-outline">Back to Home</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <div class="footer-content">
-            <div class="footer-section">
-                <h3>About AptYou</h3>
-                <p>Learning should work for everyone. We build AI-powered education platforms that actually make sense.</p>
-                <p style="margin-top: 1rem;">Technology that learns with you.</p>
-            </div>
-            <div class="footer-section">
-                <h3>Quick Links</h3>
-                <ul class="footer-links">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About Us</a></li>
-                    <li><a href="products.html">Products</a></li>
-                    <li><a href="our-story.html">Our Story</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+        <section class="wrap split product-info english" id="aptyread">
+            <div class="copy">
+                <p class="eyebrow">English · Ages 4–10</p>
+                <h2>AptyRead</h2>
+                <p>Children begin by listening to the sounds of letters. With Apty, their reading companion, they blend those sounds into words like <strong>sat</strong> and soon meet the same words in a story.</p>
+                <ul class="prose-list">
+                    <li>Build words from letters and sounds.</li>
+                    <li>Practise forming letters on screen or on paper.</li>
+                    <li>Return to favourite stories in a personal library.</li>
                 </ul>
+                <a class="btn" href="https://www.aptyread.ai/" target="_blank" rel="noopener noreferrer">Visit AptyRead <span class="arrow up" aria-hidden="true"></span></a>
             </div>
-            <div class="footer-section">
-                <h3>Products</h3>
-                <ul class="footer-links">
-                    <li><a href="https://www.aptyread.ai/" target="_blank" rel="noopener noreferrer">AptyRead</a></li>
-                    <li><a href="products.html#anar">ANAR – Your Online Tutor</a></li>
+            <div class="lesson-preview">
+                <img src="assets/images/words.webp" width="480" height="1043" alt="The letters s, a and t in an AptyRead word building activity.">
+                <img src="assets/images/story.webp" width="480" height="1043" alt="The sentence ‘Pat sat.’ on an illustrated page in AptyRead.">
+            </div>
+        </section>
+
+        <section class="wrap split product-info malayalam" id="aptymalayalam">
+            <div class="copy">
+                <p class="eyebrow">Malayalam</p>
+                <h2>AptyMalayalam</h2>
+                <p>A familiar word is a good place to start. Children hear <strong lang="ml">ആമ</strong> (tortoise), see the picture and try reading the word. Change the last letter and it becomes <strong lang="ml">ആന</strong> (elephant).</p>
+                <ul class="prose-list">
+                    <li>Match spoken words to their written forms.</li>
+                    <li>Trace letters with a finger and practise on paper.</li>
+                    <li>Progress to reading sentences and writing stories.</li>
                 </ul>
+                <a class="btn" href="https://aptymalayalam.com/" target="_blank" rel="noopener noreferrer">Visit AptyMalayalam <span class="arrow up" aria-hidden="true"></span></a>
             </div>
-            <div class="footer-section">
-                <h3>Support</h3>
-                <ul class="footer-links">
-                    <li><a href="contact.html">Contact Us</a></li>
-                    <li><a href="privacy.html">Privacy Policy</a></li>
-                    <li><a href="terms.html">Terms & Conditions</a></li>
-                </ul>
+            <div class="lesson-preview word-game" role="group" aria-label="Malayalam word activity">
+                <img src="assets/images/tortoise.webp" alt="A tortoise" loading="lazy" width="768" height="768">
+                <strong lang="ml" aria-live="polite">ആമ</strong>
+                <div role="group" aria-label="Choose the last letter" hidden>
+                    <button type="button" lang="ml" aria-pressed="true" data-animal="tortoise">മ</button>
+                    <button type="button" lang="ml" aria-pressed="false" data-animal="elephant">ന</button>
+                </div>
+                <p aria-live="polite">Tortoise</p>
             </div>
-            <div class="footer-section">
-                <h3>Connect</h3>
-                <p><strong>Email:</strong> <a href="mailto:support@aptyou.one">support@aptyou.one</a></p>
-                <p><strong>Phone:</strong> <a href="tel:+919074142163">+91-90741 42163</a></p>
+        </section>
+
+        <section class="connect">
+            <div class="wrap">
+                <div>
+                    <h2>Let’s talk about learning.</h2>
+                    <p>Get help with a product or explore a partnership with AptYou.</p>
+                </div>
+                <a class="btn" href="contact.html">Get in touch <span class="arrow up" aria-hidden="true"></span></a>
             </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2025 APTYOU SERVICES PRIVATE LIMITED. All rights reserved.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="foot-grid">
+                <div class="foot-brand">
+                    <a href="index.html" class="brand" aria-label="AptYou home"><img src="assets/brand/aptyou-white.svg" alt="AptYou" width="156" height="35"></a>
+                    <p>Learning should work for everyone.</p>
+                </div>
+                <div>
+                    <h2>Company</h2>
+                    <a href="about.html">About us</a>
+                    <a href="our-story.html">Our story</a>
+                    <a href="contact.html">Contact us</a>
+                </div>
+                <div>
+                    <h2>Products</h2>
+                    <a href="https://www.aptyread.ai/" target="_blank" rel="noopener noreferrer">AptyRead <span class="arrow up" aria-hidden="true"></span></a>
+                    <a href="https://aptymalayalam.com/" target="_blank" rel="noopener noreferrer">AptyMalayalam <span class="arrow up" aria-hidden="true"></span></a>
+                </div>
+                <div>
+                    <h2>Queries &amp; grievances</h2>
+                    <p>Jithesh P, Director</p>
+                    <a href="mailto:support@aptyou.one">support@aptyou.one</a>
+                </div>
+            </div>
+            <div class="foot-legal">
+                <small>© 2026 AptYou Services Private Limited</small>
+                <a href="privacy.html">Privacy policy</a>
+                <a href="terms.html">Terms &amp; conditions</a>
+            </div>
         </div>
     </footer>
 </body>
 </html>
-
